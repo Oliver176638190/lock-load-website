@@ -163,6 +163,17 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
     position: relative; overflow: hidden; padding: 120px 24px 80px;
 }
 .hero-bg { position: absolute; inset: 0; z-index: 0; }
+.hero-photo {
+    position: absolute; inset: 0;
+    background: url('../images/hero-lobby.jpg') center 32% / cover no-repeat;
+    background-size: cover;
+}
+.hero-overlay {
+    position: absolute; inset: 0;
+    background:
+        linear-gradient(180deg, rgba(9,14,25,0.86) 0%, rgba(9,14,25,0.55) 42%, rgba(9,14,25,0.88) 100%),
+        radial-gradient(ellipse at center, rgba(9,14,25,0.35) 0%, rgba(9,14,25,0.7) 100%);
+}
 .hero-grid {
     position: absolute; inset: 0;
     background-image:
