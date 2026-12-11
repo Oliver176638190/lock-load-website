@@ -156,7 +156,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 
 /* ===== Hero ===== */
 .hero {
-    min-height: 100vh; display: flex; align-items: flex-end; justify-content: center;
+    min-height: 100vh; display: flex; align-items: center; justify-content: center;
     position: relative; overflow: hidden; padding: 120px 24px 70px;
 }
 .hero-bg { position: absolute; inset: 0; z-index: 0; }
@@ -214,7 +214,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
     100% { transform: translateY(-100px) scale(1); opacity: 0; }
 }
 
-.hero-content { position: relative; z-index: 1; text-align: center; max-width: 900px; }
+.hero-content { position: relative; z-index: 1; text-align: center; max-width: 900px; margin-top: 16vh; }
 .hero-badge {
     display: inline-block; padding: 6px 20px;
     background: rgba(245,158,11,0.1); border: 1px solid rgba(245,158,11,0.3);
