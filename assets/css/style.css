@@ -162,9 +162,9 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .hero-bg { position: absolute; inset: 0; z-index: 0; }
 .hero-photo {
     position: absolute; inset: 0;
-    background: url('../images/hero-lobby.jpg') center 47% / cover no-repeat;
+    background: url('../images/hero-lobby.jpg') center 55% / cover no-repeat;
     background-size: cover;
-    opacity: 0.65;
+    opacity: 0.35;
 }
 .hero-overlay {
     position: absolute; inset: 0;
