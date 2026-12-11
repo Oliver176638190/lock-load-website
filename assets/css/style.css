@@ -156,8 +156,8 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 
 /* ===== Hero ===== */
 .hero {
-    min-height: 100vh; display: flex; align-items: center; justify-content: center;
-    position: relative; overflow: hidden; padding: 120px 24px 80px;
+    min-height: 100vh; display: flex; align-items: flex-end; justify-content: center;
+    position: relative; overflow: hidden; padding: 120px 24px 70px;
 }
 .hero-bg { position: absolute; inset: 0; z-index: 0; }
 .hero-photo {
@@ -222,15 +222,14 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
     color: var(--accent); letter-spacing: 2px; margin-bottom: 28px;
 }
 .hero-tagline {
-    font-size: clamp(1.3rem, 4vw, 2rem); font-weight: 700;
+    font-size: clamp(1.1rem, 3vw, 1.6rem); font-weight: 700;
     color: var(--text-primary); margin-bottom: 24px;
     display: flex; align-items: center; justify-content: center; gap: 12px;
 }
 .hero-dot { color: var(--accent); }
 .hero-desc {
-    font-size: 0.95rem; color: var(--text-secondary);
-    max-width: 1200px; margin: 0 auto 40px; line-height: 1.7;
-    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    font-size: 0.9rem; color: var(--text-secondary);
+    max-width: 900px; margin: 0 auto 36px; line-height: 1.7;
 }
 .hero-cta { display: flex; gap: 16px; justify-content: center; margin-bottom: 60px; flex-wrap: wrap; }
 
